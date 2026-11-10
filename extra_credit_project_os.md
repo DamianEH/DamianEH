@@ -19,10 +19,24 @@
 - aliases
 
 ## Outline
-
 ### Diagram
 ![Screenshot of diagram/spreadsheet](png)
-* ERD diagram
+**ERD diagram**
+* overview*
+* year
+    - year
+    - live_stream_date
+    - live_stream_length
+    - live_stream_desc
+    - overview
+    - fun_facts
+    - monetary_data*
+    - charity_recipients
+    - nominated_charities
+    - sponsors
+    - video_participants
+    - mascot_name
+    - mascot_desc
 
 #### Normalize
 ![Screenshot of normalized diagram/spreadsheet](png)
@@ -39,3 +53,6 @@
 
 ### Data Collection
 **Collecting material**
+- Year by year info
+- spreadsheet info
+- docs info

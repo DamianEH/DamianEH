@@ -1,0 +1,5 @@
+SHOW DATABASES;
+CREATE DATABASE IF NOT EXISTS dftba_p4a_db;
+
+USE dftba_p4a_db;
+

@@ -18,6 +18,9 @@
 - sleep 60 then do things
 - aliases
 
+> plan out documentation
+* commit history and issues
+
 ## Outline
 ### Diagram
 ![Screenshot of diagram/spreadsheet](png)
@@ -38,7 +41,7 @@
     - mascot_name
     - mascot_desc
 
-#### Normalize
+#### Normalization
 ![Screenshot of normalized diagram/spreadsheet](png)
 * normalized diagram of og diagram
 
@@ -50,6 +53,9 @@
 * Combines Report (with data to be collected)
 * and pseudocode
 * and required scripts, features, and outlines, etc
+    - writing out what resources I have
+    - what I need 
+    - how I need to modify existing code to fit my needs
 
 ### Data Collection
 **Collecting material**

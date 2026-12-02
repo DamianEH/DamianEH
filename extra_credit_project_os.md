@@ -21,6 +21,9 @@
 > plan out documentation
 * commit history and issues
 
+- I am working the most in erd since that's a very basic step in designing this since it is very database focused
+- start teasing out issues
+
 ## Outline
 ### Diagram
 ![Screenshot of diagram/spreadsheet](png)
